@@ -1,4 +1,4 @@
-// ツール一覧とアプデ履歴のデータ定義
+// ツール一覧とアプデ履歴のデータ定義（新しい日付が上に来る順）
 // 新しくツールやアプデ記事を増やす場合はここを編集するだけでOKです
 
 const TOOLS_DATA = [
@@ -56,6 +56,24 @@ const UPDATES_DATA = [
         date: "2026/10/16",
         title: "アプデ内容（2026/10/16）",
         url: "https://astronoka2030.github.io/moman-update2026-10-16/",
+        isLatest: false
+    },
+    {
+        date: "2026/09/10",
+        title: "アプデ内容（2026/09/10）",
+        url: "https://astronoka2030.github.io/moman-update2026-09-10/",
+        isLatest: false
+    },
+    {
+        date: "2026/08/13",
+        title: "アプデ内容（2026/08/13）",
+        url: "https://astronoka2030.github.io/moman-update2026-08-13/",
+        isLatest: false
+    },
+    {
+        date: "2026/07/22",
+        title: "アプデ内容（2026/07/22）",
+        url: "https://astronoka2030.github.io/moman-update2026-07-22/",
         isLatest: false
     }
 ];
